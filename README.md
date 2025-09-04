@@ -2,13 +2,13 @@
 Coding and simulating an air hockey device
 ---
 
-## ?? Air Hockey Machine with Arduino
+## Air Hockey Machine with Arduino
 
 This project simulates a real Air Hockey game using an **Arduino Mega 2560**. It features a countdown timer, score detection using IR sensors, a 7-segment display for showing scores, and a start button. The entire circuit is **simulated using Proteus**.
 
 ---
 
-### ?? Features
+### Features
 
 * Countdown timer to control game duration
 * Start button to begin the match
@@ -20,7 +20,7 @@ This project simulates a real Air Hockey game using an **Arduino Mega 2560**. It
 
 ---
 
-### ?? Hardware Requirements
+### Hardware Requirements
 
 * Arduino Mega 2560
 * 2x IR Sensors (one for each goal)
@@ -34,7 +34,7 @@ This project simulates a real Air Hockey game using an **Arduino Mega 2560**. It
 
 ---
 
-### ?? How It Works
+### How It Works
 
 1. Pressing the **Start** button begins the countdown timer.
 2. Each time the puck enters a goal, the corresponding **IR sensor** detects it and increases the **opponent's score**.
@@ -49,7 +49,7 @@ The full circuit and game logic are simulated using **Proteus**. The project inc
 
 ---
 
-### ?? Project Structure
+### Project Structure
 
 ```
 AirHockey-Project/
@@ -66,7 +66,7 @@ AirHockey-Project/
 
 ---
 
-### ? How to Run
+### How to Run
 
 1. Open the `.ino` file in Arduino IDE and upload it to the **Arduino Mega 2560**.
 2. Open the Proteus `.pdsprj` file to run the simulation.
@@ -74,13 +74,13 @@ AirHockey-Project/
 
 ---
 
-### ?? License
+### License
 
 This project is licensed under the **MIT License**. You are free to use, modify, and distribute it. Please keep attribution to the original author.
 
 ---
 
-### ?? Contributing
+### Contributing
 
 Feel free to contribute to this project by submitting pull requests or opening issues — for example, adding new features like sounds, LCD screens, wireless control, etc.
 
