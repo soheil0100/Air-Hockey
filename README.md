@@ -43,7 +43,7 @@ This project simulates a real Air Hockey game using an **Arduino Mega 2560**. It
 
 ---
 
-### ??? Proteus Simulation
+### Proteus Simulation
 
 The full circuit and game logic are simulated using **Proteus**. The project includes both the Arduino code and the simulation file.
 
